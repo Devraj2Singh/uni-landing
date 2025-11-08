@@ -1,0 +1,9 @@
+{
+    "university": "Pioneer Institute",
+    "courses": [
+      { "name": "BCA", "fees": "₹80,000 - ₹1,20,000/year" },
+      { "name": "MCA", "fees": "₹1,50,000 - ₹2,00,000/year" },
+      { "name": "B.Sc IT", "fees": "₹90,000 - ₹1,30,000/year" }
+    ]
+  }
+  
